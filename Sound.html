@@ -1,0 +1,66 @@
+<!-- John J., Assignment 6.1, Incorporate Sound -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Metadata and page title -->
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width", initial scale="1.0">
+     <title>Space Station Sound Experience</title>
+
+
+     
+     
+     <style>
+        /*Apply a futuristic font in our center text*/
+        body {
+            font-family: 'Obitron', 'sans-serif';
+            background-color: black;
+            color: beige;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        img {
+            width: 300px;
+            border-radius: 15px;
+            margin-top: 15px;
+        }
+        
+        button {
+        font-size: 16px;
+        padding: 10px 20px;
+        margin-top: 20px;
+        background-color: green;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        }
+
+        button:hover {
+            background-color: orangered;
+        }
+
+
+    </style>
+</head>
+<body>
+    <!-- Main header of the webpage -->
+     <h1>Experience the Sounds of the Space Station</h1>
+
+
+     <img src="SSA.jpg" alt="SSA">
+
+     <button onclick="playSound()">Play Background Sound</button>
+     <audio id="spaceAudio">
+        <source src = "c:\Users\johnr\Downloads\us-lab-background.mp3" type="audio/mpeg">
+     </audio>
+
+     <script>
+        
+        function playSound() {
+            document.getElementById('spaceAudio').play();
+        } 
+</script>        
+</body>    
+</html>
